@@ -1,0 +1,35 @@
+Serial Monitor - 115200 baud - Firefighter_Nav
+(example run: one recording and evacuation, taken from Figure 4 of the project report;
+ output of an earlier firmware revision, so wording of newer builds may differ)
+
+Bluetooth started: Firefighter_Nav
+Motion sensor WHO_AM_I: 0x70
+Motion sensor OK.
+Calibration complete.
+=== SYSTEM READY ===
+
+=== RECORDING STARTED ===
+This spot is the ORIGIN (exit).
+Checkpoint 1 saved at X 1.20 m, Y 0.02 m
+Checkpoint 2 saved at X 1.18 m, Y 2.44 m
+Checkpoint 3 saved at X 3.02 m, Y 2.41 m
+
+!!! EVACUATION STARTED !!!
+Checkpoints: 3
+1) TURN AROUND (176 deg)
+   walk 2.45 m -> CP2
+2) TURN RIGHT 89 deg
+   walk 1.85 m -> CP1
+Total: 5.50 m
+
+>>>> EVACUATION GUIDANCE <<<<
+Step 1/3 : go to CP2
+  vvv  TURN AROUND  vvv
+Leg: 2.45 m left of 2.45 m
+Obstacle: 1.84 m (clear)
+--- Reached CP2, drift fixed 0.14 m ---
+Step 2/3 : go to CP1
+  TURN RIGHT 87 deg  >>>
+*** ORIGIN REACHED - YOU ARE OUT ***
+Time taken: 46 s
+Drift corrected: 0.31 m
